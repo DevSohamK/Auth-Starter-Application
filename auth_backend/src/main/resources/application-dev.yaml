@@ -1,1 +1,29 @@
 #--> Development Configurations here
+
+#--> spring datasource properties :
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  #--> Hikari Properties
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 30000
+      connection-timeout: 10000
+      pool-name: AuthAppHikariPool
+
+  #--> Jpa Properties
+  jpa:
+    show_sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+
+
+
+
+
